@@ -1,0 +1,24 @@
+# Mac OS
+.DS_Store
+
+# C++ Derleme Ciktilari
+*.o
+*.out
+*.exe
+*.app
+*.dylib
+*.a
+
+# Build Klasorleri (CMake kullanirsan diye)
+build/
+bin/
+out/
+
+# Oyun Verisi (Skorun GitHub'a gitmemesi icin)
+highscore.txt
+
+# IDE Klasorleri (VS Code, Xcode vb.)
+.vscode/
+.vs/
+*.xcodeproj/
+*.xcworkspace/
